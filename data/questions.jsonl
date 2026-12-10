@@ -1,0 +1,30 @@
+{"id": "q01", "question": "What is the difference between a list and a tuple in Python, and when would you use each?"}
+{"id": "q02", "question": "Why is a mutable default argument risky in Python? Show a fix."}
+{"id": "q03", "question": "What is the difference between `is` and `==`?"}
+{"id": "q04", "question": "Explain how a Python dict achieves average O(1) lookup and when it degrades."}
+{"id": "q05", "question": "What is a generator, and why can it save memory?"}
+{"id": "q06", "question": "Write a decorator that logs how long a function takes."}
+{"id": "q07", "question": "What is the GIL, and how does it affect CPU-bound versus I/O-bound threads?"}
+{"id": "q08", "question": "What is the difference between shallow copy and deep copy? Give an example."}
+{"id": "q09", "question": "How does a context manager work? Write one using a class."}
+{"id": "q10", "question": "What are *args and **kwargs?"}
+{"id": "q11", "question": "Why does `[[0]*3]*3` behave unexpectedly?"}
+{"id": "q12", "question": "When would you use a set instead of a list?"}
+{"id": "q13", "question": "What is the difference between @staticmethod and @classmethod?"}
+{"id": "q14", "question": "How do you remove duplicates from a list while keeping order?"}
+{"id": "q15", "question": "What is the difference between asyncio and threading?"}
+{"id": "q16", "question": "What is the difference between WHERE and HAVING in SQL?"}
+{"id": "q17", "question": "Explain INNER, LEFT and FULL OUTER JOIN."}
+{"id": "q18", "question": "Write a SQL query for the second highest salary, handling ties."}
+{"id": "q19", "question": "What is the difference between RANK, DENSE_RANK and ROW_NUMBER?"}
+{"id": "q20", "question": "What is an index, and when can it hurt performance?"}
+{"id": "q21", "question": "How does NULL behave in comparisons and in COUNT?"}
+{"id": "q22", "question": "What is the difference between UNION and UNION ALL?"}
+{"id": "q23", "question": "What is a CTE, and how does it differ from a subquery?"}
+{"id": "q24", "question": "Write a SQL query that finds duplicate emails in a users table."}
+{"id": "q25", "question": "Why might NOT IN return no rows when the subquery contains NULL?"}
+{"id": "q26", "question": "Explain the ACID properties."}
+{"id": "q27", "question": "What is the difference between DELETE, TRUNCATE and DROP?"}
+{"id": "q28", "question": "Write a query for a running total of sales per customer by date."}
+{"id": "q29", "question": "What is database normalization up to third normal form?"}
+{"id": "q30", "question": "In what logical order are the clauses of a SELECT statement evaluated?"}

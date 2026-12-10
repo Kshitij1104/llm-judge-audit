@@ -1,0 +1,16 @@
+{
+  "providers": {
+    "groq": {"base_url": "https://api.groq.com/openai/v1", "api_key_env": "GROQ_API_KEY"},
+    "ollama": {"base_url": "http://localhost:11434/v1", "api_key_env": null}
+  },
+  "models": {
+    "small":       {"provider": "groq", "name": "openai/gpt-oss-20b",  "rpm": 4, "max_tokens": 1500},
+    "large":       {"provider": "groq", "name": "openai/gpt-oss-120b", "rpm": 4, "max_tokens": 1500},
+    "independent": {"provider": "groq", "name": "qwen/qwen3.8-27b",    "rpm": 4, "max_tokens": 2000, "extra": {"reasoning_effort": "none"}}
+  },
+  "baseline_judge": "large",
+  "fixed_judge": "independent",
+  "workers": 3,
+  "seed": 42,
+  "length_test_n": 10
+}
